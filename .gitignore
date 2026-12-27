@@ -1,0 +1,75 @@
+# Compiled artifacts
+*.o
+*.obj
+*.lo
+*.slo
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.exp
+*.dSYM/
+
+# Precompiled headers
+*.gch
+*.pch
+
+# CMake build output
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+_deps/
+install_manifest.txt
+compile_commands.json
+CMakeUserPresets.json
+CMakeLists.txt.user
+
+# Coverage and profiling
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+perf.data*
+*.perf
+*.folded
+perf/
+
+# clangd cache
+.cache/
+
+# Editors and IDEs
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+*.swp
+*.swo
+*~
+tags
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and local scratch files
+*.log
+tmp/
+log/
